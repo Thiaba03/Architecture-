@@ -1,0 +1,4 @@
+.content { display: grid; grid-template-columns: 1.1fr .9fr; gap: 7%; align-items: center; }
+.content img { width: 100%; aspect-ratio: 1.1; object-fit: cover; }
+.content p { margin-top: 25px; max-width: 500px; font: 400 clamp(20px,2.4vw,32px)/1.45 var(--font-heading); }
+@media(max-width:700px) { .content { grid-template-columns: 1fr; gap: 35px; } }
